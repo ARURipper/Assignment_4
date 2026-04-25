@@ -1,0 +1,382 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "What mechanisms cause a star to transition from the main sequence to a red giant, and how does its core pressure change?",
+    "top_title": "Stellar evolution",
+    "top_url": "https://simple.wikipedia.org/wiki/Stellar%20evolution",
+    "top_similarity": 0.6428,
+    "all_sources": [
+      {
+        "title": "Stellar evolution",
+        "url": "https://simple.wikipedia.org/wiki/Stellar%20evolution",
+        "similarity": 0.6428
+      },
+      {
+        "title": "Stellar evolution",
+        "url": "https://simple.wikipedia.org/wiki/Stellar%20evolution",
+        "similarity": 0.6241
+      },
+      {
+        "title": "Star",
+        "url": "https://simple.wikipedia.org/wiki/Star",
+        "similarity": 0.5931
+      },
+      {
+        "title": "White dwarf",
+        "url": "https://simple.wikipedia.org/wiki/White%20dwarf",
+        "similarity": 0.587
+      },
+      {
+        "title": "Star",
+        "url": "https://simple.wikipedia.org/wiki/Star",
+        "similarity": 0.5809
+      }
+    ],
+    "answer_preview": "A star transitions from the main sequence to a red giant when almost all of the hydrogen at its center has changed to helium, causing the nuclear reaction in the middle of the star to stop. As a result, the center of the star starts to get smaller due to the star's gravity.",
+    "full_answer": "A star transitions from the main sequence to a red giant when almost all of the hydrogen at its center has changed to helium, causing the nuclear reaction in the middle of the star to stop. As a result, the center of the star starts to get smaller due to the star's gravity. The layer of the star just outside the center then begins to change hydrogen to helium, releasing energy. This process causes the outer layers of the star to expand, leading to a significant increase in size and a change in surface temperature and color, resulting in the star becoming a red giant.\n\nAs for the core pressure change, when the hydrogen at the center of the star is depleted, the core contracts due to gravity, but the exact details of the core pressure change are not specified in the provided context.\n\nSources:\n[1] Stellar evolution, https://simple.wikipedia.org/wiki/Stellar%20evolution\n[3] Star, https://simple.wikipedia.org/wiki/Star",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q02",
+    "query": "How does the blood-brain barrier selectively allow molecules to pass, and what role does it play in neurological diseases?",
+    "top_title": "Capillary",
+    "top_url": "https://simple.wikipedia.org/wiki/Capillary",
+    "top_similarity": 0.5313,
+    "all_sources": [
+      {
+        "title": "Capillary",
+        "url": "https://simple.wikipedia.org/wiki/Capillary",
+        "similarity": 0.5313
+      },
+      {
+        "title": "Brain",
+        "url": "https://simple.wikipedia.org/wiki/Brain",
+        "similarity": 0.4589
+      },
+      {
+        "title": "Cell membrane",
+        "url": "https://simple.wikipedia.org/wiki/Cell%20membrane",
+        "similarity": 0.4493
+      },
+      {
+        "title": "Alzheimer's disease",
+        "url": "https://simple.wikipedia.org/wiki/Alzheimer%27s%20disease",
+        "similarity": 0.4459
+      },
+      {
+        "title": "Neuron",
+        "url": "https://simple.wikipedia.org/wiki/Neuron",
+        "similarity": 0.4305
+      }
+    ],
+    "answer_preview": "I do not know based on the provided context. \nSources:\n[1] title: Capillary, url: https://simple.wikipedia.org/wiki/Capillary\n[2] title: Brain, url: https://simple.wikipedia.org/wiki/Brain\n[3] title: Cell membrane, url: https://simple.wikipedia.org/wiki/Cell%20membrane\n[4] title: Alzheimer's disease, url: https://simple.wikipedia.org/wiki/Alzheimer%27s%20disease\n[5] title: Neuron, url: https://simple.wikipedia.org/wiki/Neuron.",
+    "full_answer": "I do not know based on the provided context.\n\nSources:\n[1] title: Capillary, url: https://simple.wikipedia.org/wiki/Capillary\n[2] title: Brain, url: https://simple.wikipedia.org/wiki/Brain\n[3] title: Cell membrane, url: https://simple.wikipedia.org/wiki/Cell%20membrane\n[4] title: Alzheimer's disease, url: https://simple.wikipedia.org/wiki/Alzheimer%27s%20disease\n[5] title: Neuron, url: https://simple.wikipedia.org/wiki/Neuron",
+    "grounded": false,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q03",
+    "query": "What is the difference between mitosis and meiosis in terms of genetic outcome and biological purpose?",
+    "top_title": "Sexual reproduction",
+    "top_url": "https://simple.wikipedia.org/wiki/Sexual%20reproduction",
+    "top_similarity": 0.5453,
+    "all_sources": [
+      {
+        "title": "Sexual reproduction",
+        "url": "https://simple.wikipedia.org/wiki/Sexual%20reproduction",
+        "similarity": 0.5453
+      },
+      {
+        "title": "Embryo",
+        "url": "https://simple.wikipedia.org/wiki/Embryo",
+        "similarity": 0.5415
+      },
+      {
+        "title": "Sexual reproduction",
+        "url": "https://simple.wikipedia.org/wiki/Sexual%20reproduction",
+        "similarity": 0.5125
+      },
+      {
+        "title": "Chromosome",
+        "url": "https://simple.wikipedia.org/wiki/Chromosome",
+        "similarity": 0.5117
+      },
+      {
+        "title": "Sexual reproduction",
+        "url": "https://simple.wikipedia.org/wiki/Sexual%20reproduction",
+        "similarity": 0.4802
+      }
+    ],
+    "answer_preview": "The difference between mitosis and meiosis in terms of genetic outcome and biological purpose is that mitosis results in cells that are genetically identical to the parent cell, whereas meiosis results in cells (gametes) that have only one set of chromosomes and are genetically unique due to processes like assortment and crossing over. Meiosis is a specialized type of cell division that occurs in reproductive cells, leading to increased genetic variation among offspring, which is beneficial for survival.",
+    "full_answer": "The difference between mitosis and meiosis in terms of genetic outcome and biological purpose is that mitosis results in cells that are genetically identical to the parent cell, whereas meiosis results in cells (gametes) that have only one set of chromosomes and are genetically unique due to processes like assortment and crossing over. Meiosis is a specialized type of cell division that occurs in reproductive cells, leading to increased genetic variation among offspring, which is beneficial for survival. Mitosis, on the other hand, is involved in the development of an embryo through repeated cell divisions.\n\nSources:\n[1] title: Sexual reproduction | url: https://simple.wikipedia.org/wiki/Sexual%20reproduction\n[2] title: Embryo | url: https://simple.wikipedia.org/wiki/Embryo\n[3] title: Sexual reproduction | url: https://simple.wikipedia.org/wiki/Sexual%20reproduction\n[4] title: Chromosome | url: https://simple.wikipedia.org/wiki/Chromosome",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q04",
+    "query": "How did the Treaty of Versailles contribute to the economic and political conditions that led to World War II?",
+    "top_title": "Treaty of Versailles",
+    "top_url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+    "top_similarity": 0.6625,
+    "all_sources": [
+      {
+        "title": "Treaty of Versailles",
+        "url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+        "similarity": 0.6625
+      },
+      {
+        "title": "Treaty of Versailles",
+        "url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+        "similarity": 0.6465
+      },
+      {
+        "title": "Treaty of Versailles",
+        "url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+        "similarity": 0.6197
+      },
+      {
+        "title": "Treaty of Versailles",
+        "url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+        "similarity": 0.6041
+      },
+      {
+        "title": "Treaty of Versailles",
+        "url": "https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+        "similarity": 0.5855
+      }
+    ],
+    "answer_preview": "The Treaty of Versailles contributed to the economic and political conditions that led to World War II by imposing harsh measures on Germany, including significant territorial losses, massive reparations, and limitations on its military. These measures led to economic collapse, hyperinflation, and widespread resentment among the German people (2.",
+    "full_answer": "The Treaty of Versailles contributed to the economic and political conditions that led to World War II by imposing harsh measures on Germany, including significant territorial losses, massive reparations, and limitations on its military. These measures led to economic collapse, hyperinflation, and widespread resentment among the German people (2. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles). The treaty's terms were seen as unfair and one-sided, fueling nationalist sentiment and creating an environment in which extremist ideologies like Nazism could thrive (3. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles). The economic burdens imposed by the treaty, including the requirement to pay huge reparations, led to political instability and eventually enabled Adolf Hitler to rise to power and pursue an aggressive foreign policy (1. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles). The treaty's failure to establish a lasting peace and its role in creating an environment conducive to the rise of Nazi Germany ultimately contributed to the outbreak of World War II (5. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles).\n\nSources:\n1. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles\n2. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles\n3. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles\n5. Treaty of Versailles, https://simple.wikipedia.org/wiki/Treaty%20of%20Versailles",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q05",
+    "query": "What is the relationship between entropy and the second law of thermodynamics in isolated systems?",
+    "top_title": "Thermodynamics",
+    "top_url": "https://simple.wikipedia.org/wiki/Thermodynamics",
+    "top_similarity": 0.5714,
+    "all_sources": [
+      {
+        "title": "Thermodynamics",
+        "url": "https://simple.wikipedia.org/wiki/Thermodynamics",
+        "similarity": 0.5714
+      },
+      {
+        "title": "Thermodynamics",
+        "url": "https://simple.wikipedia.org/wiki/Thermodynamics",
+        "similarity": 0.5003
+      },
+      {
+        "title": "Negentropy",
+        "url": "https://simple.wikipedia.org/wiki/Negentropy",
+        "similarity": 0.468
+      },
+      {
+        "title": "Information entropy",
+        "url": "https://simple.wikipedia.org/wiki/Information%20entropy",
+        "similarity": 0.4645
+      },
+      {
+        "title": "Information entropy",
+        "url": "https://simple.wikipedia.org/wiki/Information%20entropy",
+        "similarity": 0.4225
+      }
+    ],
+    "answer_preview": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time. This means that in isolated systems, entropy, which is a measure of disorder or randomness, will always increase, and it is not possible for entropy to decrease spontaneously.",
+    "full_answer": "The second law of thermodynamics states that the total entropy of an isolated system always increases over time. This means that in isolated systems, entropy, which is a measure of disorder or randomness, will always increase, and it is not possible for entropy to decrease spontaneously. \n\nAccording to the context, the second law of thermodynamics is related to entropy in that it describes how entropy changes in isolated systems. The context also mentions that the opposite of entropy is negentropy, which is a temporary condition where certain things are hotter and more highly organized than the surrounding space.\n\nSources:\n[1] Thermodynamics | https://simple.wikipedia.org/wiki/Thermodynamics\n[3] Negentropy | https://simple.wikipedia.org/wiki/Negentropy",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q06",
+    "query": "How does CRISPR-Cas9 identify and cut specific DNA sequences, and what are its medical implications?",
+    "top_title": "Genetics",
+    "top_url": "https://simple.wikipedia.org/wiki/Genetics",
+    "top_similarity": 0.5494,
+    "all_sources": [
+      {
+        "title": "Genetics",
+        "url": "https://simple.wikipedia.org/wiki/Genetics",
+        "similarity": 0.5494
+      },
+      {
+        "title": "DNA",
+        "url": "https://simple.wikipedia.org/wiki/DNA",
+        "similarity": 0.4552
+      },
+      {
+        "title": "DNA",
+        "url": "https://simple.wikipedia.org/wiki/DNA",
+        "similarity": 0.4014
+      },
+      {
+        "title": "Genetics",
+        "url": "https://simple.wikipedia.org/wiki/Genetics",
+        "similarity": 0.38
+      },
+      {
+        "title": "Genetic engineering",
+        "url": "https://simple.wikipedia.org/wiki/Genetic%20engineering",
+        "similarity": 0.3737
+      }
+    ],
+    "answer_preview": "I do not know based on the provided context how CRISPR-Cas9 identifies and cuts specific DNA sequences. However, I can tell you that CRISPR-Cas9 is a discovery made by Jennifer Doudna and Emmanuelle Charpentier in 2012, which has been called one of the most significant discoveries in the history of biology, and they shared the 2020 Nobel Prize in Chemistry.",
+    "full_answer": "I do not know based on the provided context how CRISPR-Cas9 identifies and cuts specific DNA sequences. However, I can tell you that CRISPR-Cas9 is a discovery made by Jennifer Doudna and Emmanuelle Charpentier in 2012, which has been called one of the most significant discoveries in the history of biology, and they shared the 2020 Nobel Prize in Chemistry. \n\nSources:\n[1] title: Genetics, url: https://simple.wikipedia.org/wiki/Genetics",
+    "grounded": false,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q07",
+    "query": "What distinguishes a federal system of government from a unitary one, and what are the advantages of each?",
+    "top_title": "State",
+    "top_url": "https://simple.wikipedia.org/wiki/State",
+    "top_similarity": 0.5099,
+    "all_sources": [
+      {
+        "title": "State",
+        "url": "https://simple.wikipedia.org/wiki/State",
+        "similarity": 0.5099
+      },
+      {
+        "title": "Government",
+        "url": "https://simple.wikipedia.org/wiki/Government",
+        "similarity": 0.5061
+      },
+      {
+        "title": "Head of state",
+        "url": "https://simple.wikipedia.org/wiki/Head%20of%20state",
+        "similarity": 0.464
+      },
+      {
+        "title": "State",
+        "url": "https://simple.wikipedia.org/wiki/State",
+        "similarity": 0.4595
+      },
+      {
+        "title": "Head of state",
+        "url": "https://simple.wikipedia.org/wiki/Head%20of%20state",
+        "similarity": 0.4545
+      }
+    ],
+    "answer_preview": "I do not know based on the provided context. \nSources:\n None of the provided passages discuss the differences between federal and unitary systems of government, or their advantages.",
+    "full_answer": "I do not know based on the provided context.\n\nSources:\n None of the provided passages discuss the differences between federal and unitary systems of government, or their advantages.",
+    "grounded": false,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q08",
+    "query": "How do tectonic plate boundaries differ in geological activity between convergent, divergent, and transform boundaries?",
+    "top_title": "Earth",
+    "top_url": "https://simple.wikipedia.org/wiki/Earth",
+    "top_similarity": 0.6217,
+    "all_sources": [
+      {
+        "title": "Earth",
+        "url": "https://simple.wikipedia.org/wiki/Earth",
+        "similarity": 0.6217
+      },
+      {
+        "title": "Land",
+        "url": "https://simple.wikipedia.org/wiki/Land",
+        "similarity": 0.5899
+      },
+      {
+        "title": "Mariana Trench",
+        "url": "https://simple.wikipedia.org/wiki/Mariana%20Trench",
+        "similarity": 0.5434
+      },
+      {
+        "title": "List of tectonic plates",
+        "url": "https://simple.wikipedia.org/wiki/List%20of%20tectonic%20plates",
+        "similarity": 0.5343
+      },
+      {
+        "title": "Mountain",
+        "url": "https://simple.wikipedia.org/wiki/Mountain",
+        "similarity": 0.5267
+      }
+    ],
+    "answer_preview": "Tectonic plate boundaries differ in geological activity between convergent, divergent, and transform boundaries. Convergent boundaries occur when two plates move towards each other, resulting in the formation of islands, volcanoes, and high mountain ranges (such as the Andes and Himalayas) [1, Earth, https://simple.wikipedia.org/wiki/Earth].",
+    "full_answer": "Tectonic plate boundaries differ in geological activity between convergent, divergent, and transform boundaries. Convergent boundaries occur when two plates move towards each other, resulting in the formation of islands, volcanoes, and high mountain ranges (such as the Andes and Himalayas) [1, Earth, https://simple.wikipedia.org/wiki/Earth]. This process can also lead to the folding of the Earth's surface, creating mountains [2, Land, https://simple.wikipedia.org/wiki/Land]. Divergent boundaries, on the other hand, occur when two plates move away from each other, allowing the warm liquid rock inside the Earth to come out and creating special mountain ranges below the sea or large low lands like Africa's Great Rift Valley [1, Earth, https://simple.wikipedia.org/wiki/Earth]. Transform boundaries occur when plates move beside each other, resulting in the crushing of their edges and the creation of many shocks as they move, as seen in the San Andreas Fault [1, Earth, https://simple.wikipedia.org/wiki/Earth]. The movement of tectonic plates can also lead to the formation of deep-sea trenches, such as the Mariana Trench, where one plate is subducted beneath another [3, Mariana Trench, https://simple.wikipedia.org/wiki/Mariana%20Trench].\n\nSources:\n[1] Earth, https://simple.wikipedia.org/wiki/Earth\n[2] Land, https://simple.wikipedia.org/wiki/Land\n[3] Mariana Trench, https://simple.wikipedia.org/wiki/Mariana%20Trench",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q09",
+    "query": "What role did the Silk Road play in the spread of religion, disease, and technology across Eurasia?",
+    "top_title": "Middle Ages",
+    "top_url": "https://simple.wikipedia.org/wiki/Middle%20Ages",
+    "top_similarity": 0.6542,
+    "all_sources": [
+      {
+        "title": "Middle Ages",
+        "url": "https://simple.wikipedia.org/wiki/Middle%20Ages",
+        "similarity": 0.6542
+      },
+      {
+        "title": "Middle Ages",
+        "url": "https://simple.wikipedia.org/wiki/Middle%20Ages",
+        "similarity": 0.6383
+      },
+      {
+        "title": "Middle Ages",
+        "url": "https://simple.wikipedia.org/wiki/Middle%20Ages",
+        "similarity": 0.5542
+      },
+      {
+        "title": "Middle Ages",
+        "url": "https://simple.wikipedia.org/wiki/Middle%20Ages",
+        "similarity": 0.5339
+      },
+      {
+        "title": "China",
+        "url": "https://simple.wikipedia.org/wiki/China",
+        "similarity": 0.4888
+      }
+    ],
+    "answer_preview": "The Silk Road played a significant role in the spread of religion, disease, and technology across Eurasia. It was a trade route that connected Europe to the Middle East and East Asia, allowing for the exchange of goods, ideas, and cultures.",
+    "full_answer": "The Silk Road played a significant role in the spread of religion, disease, and technology across Eurasia. It was a trade route that connected Europe to the Middle East and East Asia, allowing for the exchange of goods, ideas, and cultures. The Silk Road facilitated the spread of Buddhism from India to other parts of Asia, as Muslim invaders drove Buddhism out of India, forcing it to flee east (2, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages). \n\nThe Silk Road also contributed to the spread of disease, as traders and travelers carried the Black Plague from Asia to Europe, devastating the world population from 1347 to 1351 (1, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages; 2, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages). \n\nIn terms of technology, the Silk Road enabled the exchange of innovations, such as the development of algebra by Al-Khwarizmi, a Persian Muslim mathematician, during the Islamic Golden Age (1, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages). The Silk Road also facilitated the trade of valuable items like silk, porcelain, and spices, which traveled thousands of miles across deserts, mountains, and plains (1, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages; 2, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages). \n\nThe Pax Mongolica, a period of relative peace and stability under the Mongol Empire, further expanded international trade and diplomacy along the Silk Road, allowing for the safe travel of trade, technologies, and ideas throughout Eurasia (3, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages; 4, Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages).\n\nSources:\n1. Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages\n2. Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages\n3. Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages\n4. Middle Ages, https://simple.wikipedia.org/wiki/Middle%20Ages",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  },
+  {
+    "query_id": "Q10",
+    "query": "How does the dopamine reward pathway in the brain relate to addiction and compulsive behavior?",
+    "top_title": "Addiction",
+    "top_url": "https://simple.wikipedia.org/wiki/Addiction",
+    "top_similarity": 0.5643,
+    "all_sources": [
+      {
+        "title": "Addiction",
+        "url": "https://simple.wikipedia.org/wiki/Addiction",
+        "similarity": 0.5643
+      },
+      {
+        "title": "Hard and soft drugs",
+        "url": "https://simple.wikipedia.org/wiki/Hard%20and%20soft%20drugs",
+        "similarity": 0.562
+      },
+      {
+        "title": "Addiction",
+        "url": "https://simple.wikipedia.org/wiki/Addiction",
+        "similarity": 0.5188
+      },
+      {
+        "title": "Hard and soft drugs",
+        "url": "https://simple.wikipedia.org/wiki/Hard%20and%20soft%20drugs",
+        "similarity": 0.4777
+      },
+      {
+        "title": "Addiction",
+        "url": "https://simple.wikipedia.org/wiki/Addiction",
+        "similarity": 0.4774
+      }
+    ],
+    "answer_preview": "The dopamine reward pathway in the brain is closely related to addiction and compulsive behavior. When drugs enter the brain, they cause a flood of dopamine, a brain chemical that helps regulate emotions and feelings of pleasure.",
+    "full_answer": "The dopamine reward pathway in the brain is closely related to addiction and compulsive behavior. When drugs enter the brain, they cause a flood of dopamine, a brain chemical that helps regulate emotions and feelings of pleasure. This flood of dopamine is what causes a “high” and can lead to intense cravings and compulsive drug use. The brain's \"reward\" circuit, which is part of the limbic system, is affected by all drugs, including nicotine, cocaine, and marijuana, and this can lead to substance dependency or addiction.\n\nSources:\n[2] title: Hard and soft drugs, url: https://simple.wikipedia.org/wiki/Hard%20and%20soft%20drugs\n[4] title: Hard and soft drugs, url: https://simple.wikipedia.org/wiki/Hard%20and%20soft%20drugs",
+    "grounded": true,
+    "corpus_coverage": "wiki_only"
+  }
+]

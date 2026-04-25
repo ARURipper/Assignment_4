@@ -1,0 +1,466 @@
+{
+  "targeted": [
+    {
+      "query_id": "T01",
+      "query_type": "TARGETED",
+      "query": "How does neuroplasticity allow the brain to reorganise itself after injury, and what are the key mechanisms involved?",
+      "top_title": "01 Neuroplasticity",
+      "top_url": "local://data/01_neuroplasticity.txt",
+      "top_similarity": 0.6613,
+      "all_sources": [
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.6613,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.6572,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.5764,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.5343,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.4456,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "custom_only",
+      "wiki_chunks": 0,
+      "custom_chunks": 5,
+      "answer_preview": "Neuroplasticity allows the brain to reorganise itself after injury through various mechanisms, including synaptic plasticity, structural plasticity, and cortical remapping. After a stroke, neurons in the infarcted area die due to lack of oxygen, but surrounding brain regions can take over some of the functions previously carried out by the damaged area through intensive, repetitive physical therapy and cognitive rehabilitation (2, 01 Neuroplasticity, local://data/01_neuroplasticity.txt, 3, 01 Neuroplasticity, local://data/01_neuroplasticity.txt).",
+      "full_answer": "Neuroplasticity allows the brain to reorganise itself after injury through various mechanisms, including synaptic plasticity, structural plasticity, and cortical remapping. After a stroke, neurons in the infarcted area die due to lack of oxygen, but surrounding brain regions can take over some of the functions previously carried out by the damaged area through intensive, repetitive physical therapy and cognitive rehabilitation (2, 01 Neuroplasticity, local://data/01_neuroplasticity.txt, 3, 01 Neuroplasticity, local://data/01_neuroplasticity.txt). The principle underlying such rehabilitation is that practice drives plasticity, forcing the brain to reorganise and strengthen the relevant circuits (2, 01 Neuroplasticity, local://data/01_neuroplasticity.txt). Key mechanisms involved include long-term potentiation (LTP) and long-term depression (LTD), which refer to changes in the strength of existing synaptic connections (1, 01 Neuroplasticity, local://data/01_neuroplasticity.txt, 4, 01 Neuroplasticity, local://data/01_neuroplasticity.txt).\n\nSources:\n1. 01 Neuroplasticity, local://data/01_neuroplasticity.txt\n2. 01 Neuroplasticity, local://data/01_neuroplasticity.txt\n3. 01 Neuroplasticity, local://data/01_neuroplasticity.txt\n4. 01 Neuroplasticity, local://data/01_neuroplasticity.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "T02",
+      "query_type": "TARGETED",
+      "query": "How does CRISPR-Cas9 use guide RNA to locate and edit specific DNA sequences, and what are its therapeutic applications?",
+      "top_title": "02 Crispr Gene Editing",
+      "top_url": "local://data/02_crispr_gene_editing.txt",
+      "top_similarity": 0.7661,
+      "all_sources": [
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.7661,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.7418,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.6451,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.6228,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.608,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "custom_only",
+      "wiki_chunks": 0,
+      "custom_chunks": 5,
+      "answer_preview": "CRISPR-Cas9 uses guide RNA to locate and edit specific DNA sequences by fusing two RNA molecules into a single guide RNA (sgRNA) that matches the target DNA sequence. The Cas9 protein, directed by the guide RNA, travels through the nucleus and finds the complementary DNA sequence, requiring a short sequence called a PAM (protospacer adjacent motif) immediately next to the target site.",
+      "full_answer": "CRISPR-Cas9 uses guide RNA to locate and edit specific DNA sequences by fusing two RNA molecules into a single guide RNA (sgRNA) that matches the target DNA sequence. The Cas9 protein, directed by the guide RNA, travels through the nucleus and finds the complementary DNA sequence, requiring a short sequence called a PAM (protospacer adjacent motif) immediately next to the target site. Once located, Cas9 cuts both strands of the DNA double helix, creating a double-strand break. The cell then attempts to repair this break, allowing for gene editing. CRISPR-Cas9 has various therapeutic applications, including treating blood disorders such as sickle cell disease and beta-thalassemia, as well as being investigated for treating cancer, HIV, Huntington's disease, and other conditions.\n\nSources:\n[1] 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt\n[2] 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt\n[3] 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt\n[5] 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "T03",
+      "query_type": "TARGETED",
+      "query": "What are climate tipping points and why are the Amazon rainforest and Greenland ice sheet considered critical thresholds?",
+      "top_title": "03 Climate Tipping Points",
+      "top_url": "local://data/03_climate_tipping_points.txt",
+      "top_similarity": 0.7552,
+      "all_sources": [
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.7552,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.6619,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.5684,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.531,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.5276,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "custom_only",
+      "wiki_chunks": 0,
+      "custom_chunks": 5,
+      "answer_preview": "Climate tipping points refer to thresholds in the Earth's climate system beyond which a small additional change triggers a self-reinforcing shift to a qualitatively different state, making it difficult or impossible to reverse even if the original forcing is removed (1. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt).",
+      "full_answer": "Climate tipping points refer to thresholds in the Earth's climate system beyond which a small additional change triggers a self-reinforcing shift to a qualitatively different state, making it difficult or impossible to reverse even if the original forcing is removed (1. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt). The Amazon rainforest and Greenland ice sheet are considered critical thresholds because they are at risk of irreversible changes due to climate change and other human activities. The Amazon rainforest is under pressure from deforestation, which could lead to a permanent shift in regional rainfall patterns if tree cover falls below 20-25% of the original forest (2. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt). The Greenland ice sheet, on the other hand, may begin an irreversible self-reinforcing retreat if global warming exceeds 1.5-2 degrees Celsius above pre-industrial levels (1. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt, 2. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt).\n\nSources:\n1. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt\n2. 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "T04",
+      "query_type": "TARGETED",
+      "query": "How do deep reinforcement learning agents use reward signals and value functions to learn optimal policies?",
+      "top_title": "04 Deep Reinforcement Learning",
+      "top_url": "local://data/04_deep_reinforcement_learning.txt",
+      "top_similarity": 0.7173,
+      "all_sources": [
+        {
+          "title": "04 Deep Reinforcement Learning",
+          "url": "local://data/04_deep_reinforcement_learning.txt",
+          "similarity": 0.7173,
+          "type": "custom"
+        },
+        {
+          "title": "04 Deep Reinforcement Learning",
+          "url": "local://data/04_deep_reinforcement_learning.txt",
+          "similarity": 0.6127,
+          "type": "custom"
+        },
+        {
+          "title": "04 Deep Reinforcement Learning",
+          "url": "local://data/04_deep_reinforcement_learning.txt",
+          "similarity": 0.6056,
+          "type": "custom"
+        },
+        {
+          "title": "04 Deep Reinforcement Learning",
+          "url": "local://data/04_deep_reinforcement_learning.txt",
+          "similarity": 0.5984,
+          "type": "custom"
+        },
+        {
+          "title": "04 Deep Reinforcement Learning",
+          "url": "local://data/04_deep_reinforcement_learning.txt",
+          "similarity": 0.5975,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "custom_only",
+      "wiki_chunks": 0,
+      "custom_chunks": 5,
+      "answer_preview": "Deep reinforcement learning agents use reward signals and value functions to learn optimal policies through various methods. The agent observes a state, takes an action, receives a reward signal, and transitions to a new state, with the goal of learning a policy that maximises the expected cumulative reward over time (1.",
+      "full_answer": "Deep reinforcement learning agents use reward signals and value functions to learn optimal policies through various methods. The agent observes a state, takes an action, receives a reward signal, and transitions to a new state, with the goal of learning a policy that maximises the expected cumulative reward over time (1. 04 Deep Reinforcement Learning | url: local://data/04_deep_reinforcement_learning.txt). Value-based methods assign a numerical value to states or state-action pairs, representing the expected return from that point forward, using techniques such as Q-learning and Deep Q-Networks (DQN) (3. 04 Deep Reinforcement Learning | url: local://data/04_deep_reinforcement_learning.txt). The Q-value function Q(s, a) gives the expected return starting from state s, taking action a, and then following the policy (3. 04 Deep Reinforcement Learning | url: local://data/04_deep_reinforcement_learning.txt). \n\nSources:\n1. 04 Deep Reinforcement Learning | url: local://data/04_deep_reinforcement_learning.txt\n3. 04 Deep Reinforcement Learning | url: local://data/04_deep_reinforcement_learning.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "T05",
+      "query_type": "TARGETED",
+      "query": "How do subduction zones at convergent plate boundaries produce both earthquakes and volcanic activity?",
+      "top_title": "05 Plate Tectonics Volcanoes",
+      "top_url": "local://data/05_plate_tectonics_volcanoes.txt",
+      "top_similarity": 0.7052,
+      "all_sources": [
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.7052,
+          "type": "custom"
+        },
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6963,
+          "type": "custom"
+        },
+        {
+          "title": "Earth",
+          "url": "https://simple.wikipedia.org/wiki/Earth",
+          "similarity": 0.6876,
+          "type": "wiki"
+        },
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6747,
+          "type": "custom"
+        },
+        {
+          "title": "Earthquake",
+          "url": "https://simple.wikipedia.org/wiki/Earthquake",
+          "similarity": 0.6675,
+          "type": "wiki"
+        }
+      ],
+      "corpus_coverage": "both",
+      "wiki_chunks": 2,
+      "custom_chunks": 3,
+      "answer_preview": "At convergent boundaries, plates move toward each other, and if an oceanic plate collides with a continental plate, the denser oceanic plate is forced beneath the continental plate in a process called subduction. As the subducting plate descends, it heats and partially melts, generating magma that rises through the overriding plate to form chains of volcanoes.",
+      "full_answer": "At convergent boundaries, plates move toward each other, and if an oceanic plate collides with a continental plate, the denser oceanic plate is forced beneath the continental plate in a process called subduction. As the subducting plate descends, it heats and partially melts, generating magma that rises through the overriding plate to form chains of volcanoes. This process also produces earthquakes. The subduction of the Juan de Fuca plate beneath North America, for example, has formed the Cascade Range, a continental volcanic arc that includes Mount St. Helens and Mount Rainier.\n\nSources:\n[1] 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt\n[4] 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt",
+      "grounded": true
+    }
+  ],
+  "cross_corpus": [
+    {
+      "query_id": "C01",
+      "query_type": "CROSS-CORPUS",
+      "query": "What biological mechanisms allow the brain to adapt and recover from disease or physical damage?",
+      "top_title": "01 Neuroplasticity",
+      "top_url": "local://data/01_neuroplasticity.txt",
+      "top_similarity": 0.5393,
+      "all_sources": [
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.5393,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.5149,
+          "type": "custom"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.4777,
+          "type": "custom"
+        },
+        {
+          "title": "Alzheimer's disease",
+          "url": "https://simple.wikipedia.org/wiki/Alzheimer%27s%20disease",
+          "similarity": 0.4559,
+          "type": "wiki"
+        },
+        {
+          "title": "01 Neuroplasticity",
+          "url": "local://data/01_neuroplasticity.txt",
+          "similarity": 0.4543,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "both",
+      "wiki_chunks": 1,
+      "custom_chunks": 4,
+      "answer_preview": "The biological mechanisms that allow the brain to adapt and recover from disease or physical damage include neuroplasticity, which is the ability of the nervous system to change its structure, function, and connections in response to experience, learning, injury, or environmental stimulation. This can occur through synaptic plasticity, where the strength of existing synaptic connections changes, or through structural plasticity, which involves physical changes to the brain, such as the growth of new dendrites and axons, or the birth of new neurons through neurogenesis.",
+      "full_answer": "The biological mechanisms that allow the brain to adapt and recover from disease or physical damage include neuroplasticity, which is the ability of the nervous system to change its structure, function, and connections in response to experience, learning, injury, or environmental stimulation. This can occur through synaptic plasticity, where the strength of existing synaptic connections changes, or through structural plasticity, which involves physical changes to the brain, such as the growth of new dendrites and axons, or the birth of new neurons through neurogenesis. Cortical remapping is another form of neuroplasticity that allows the brain to reorganize itself in response to injury or changes in the environment.\n\nSources:\n[1] title: 01 Neuroplasticity | url: local://data/01_neuroplasticity.txt\n[2] title: 01 Neuroplasticity | url: local://data/01_neuroplasticity.txt\n[3] title: 01 Neuroplasticity | url: local://data/01_neuroplasticity.txt\n[5] title: 01 Neuroplasticity | url: local://data/01_neuroplasticity.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "C02",
+      "query_type": "CROSS-CORPUS",
+      "query": "How are gene-editing technologies changing the treatment of inherited diseases in humans?",
+      "top_title": "02 Crispr Gene Editing",
+      "top_url": "local://data/02_crispr_gene_editing.txt",
+      "top_similarity": 0.659,
+      "all_sources": [
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.659,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.6123,
+          "type": "custom"
+        },
+        {
+          "title": "02 Crispr Gene Editing",
+          "url": "local://data/02_crispr_gene_editing.txt",
+          "similarity": 0.6081,
+          "type": "custom"
+        },
+        {
+          "title": "Genetics",
+          "url": "https://simple.wikipedia.org/wiki/Genetics",
+          "similarity": 0.5471,
+          "type": "wiki"
+        },
+        {
+          "title": "Genetic engineering",
+          "url": "https://simple.wikipedia.org/wiki/Genetic%20engineering",
+          "similarity": 0.5314,
+          "type": "wiki"
+        }
+      ],
+      "corpus_coverage": "both",
+      "wiki_chunks": 2,
+      "custom_chunks": 3,
+      "answer_preview": "Gene-editing technologies, such as CRISPR, are changing the treatment of inherited diseases in humans by allowing for precise edits to the genome. CRISPR is being used to treat a wide range of conditions, including blood disorders, cancer, and muscular dystrophy.",
+      "full_answer": "Gene-editing technologies, such as CRISPR, are changing the treatment of inherited diseases in humans by allowing for precise edits to the genome. CRISPR is being used to treat a wide range of conditions, including blood disorders, cancer, and muscular dystrophy. For example, the first CRISPR-based medicine, Casgevy, was approved in 2023 for the treatment of sickle cell disease and transfusion-dependent beta-thalassemia. This medicine works by editing patients' own stem cells outside the body to reactivate fetal haemoglobin production, compensating for the defective adult haemoglobin. \n\nSources:\n[1] title: 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt\n[3] title: 02 Crispr Gene Editing | url: local://data/02_crispr_gene_editing.txt",
+      "grounded": true
+    },
+    {
+      "query_id": "C03",
+      "query_type": "CROSS-CORPUS",
+      "query": "What is the relationship between greenhouse gas emissions and global temperature tipping points?",
+      "top_title": "03 Climate Tipping Points",
+      "top_url": "local://data/03_climate_tipping_points.txt",
+      "top_similarity": 0.6165,
+      "all_sources": [
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.6165,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.6117,
+          "type": "custom"
+        },
+        {
+          "title": "Greenhouse effect",
+          "url": "https://simple.wikipedia.org/wiki/Greenhouse%20effect",
+          "similarity": 0.5732,
+          "type": "wiki"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.548,
+          "type": "custom"
+        },
+        {
+          "title": "03 Climate Tipping Points",
+          "url": "local://data/03_climate_tipping_points.txt",
+          "similarity": 0.5474,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "both",
+      "wiki_chunks": 1,
+      "custom_chunks": 4,
+      "answer_preview": "The relationship between greenhouse gas emissions and global temperature tipping points is that an increase in greenhouse gas emissions can lead to a rise in global temperatures, which in turn can trigger tipping points, causing abrupt and irreversible changes to the climate system. According to the context, once a tipping point is crossed, the change becomes difficult or impossible to reverse, even if the original forcing is removed.",
+      "full_answer": "The relationship between greenhouse gas emissions and global temperature tipping points is that an increase in greenhouse gas emissions can lead to a rise in global temperatures, which in turn can trigger tipping points, causing abrupt and irreversible changes to the climate system. According to the context, once a tipping point is crossed, the change becomes difficult or impossible to reverse, even if the original forcing is removed. The most important greenhouse gases in Earth's atmosphere are water vapor, carbon dioxide (CO2), and methane, and when there is more greenhouse gas in the air, the air holds more heat, leading to climate change and global warming.\n\nSources:\n[1] 03 Climate Tipping Points | url: local://data/03_climate_tipping_points.txt\n[3] Greenhouse effect | url: https://simple.wikipedia.org/wiki/Greenhouse%20effect",
+      "grounded": true
+    },
+    {
+      "query_id": "C04",
+      "query_type": "CROSS-CORPUS",
+      "query": "How do learning algorithms in artificial intelligence relate to how animals learn through trial and error?",
+      "top_title": "Learning",
+      "top_url": "https://simple.wikipedia.org/wiki/Learning",
+      "top_similarity": 0.5116,
+      "all_sources": [
+        {
+          "title": "Learning",
+          "url": "https://simple.wikipedia.org/wiki/Learning",
+          "similarity": 0.5116,
+          "type": "wiki"
+        },
+        {
+          "title": "Artificial intelligence",
+          "url": "https://simple.wikipedia.org/wiki/Artificial%20intelligence",
+          "similarity": 0.4614,
+          "type": "wiki"
+        },
+        {
+          "title": "Artificial intelligence",
+          "url": "https://simple.wikipedia.org/wiki/Artificial%20intelligence",
+          "similarity": 0.4597,
+          "type": "wiki"
+        },
+        {
+          "title": "Error",
+          "url": "https://simple.wikipedia.org/wiki/Error",
+          "similarity": 0.4542,
+          "type": "wiki"
+        },
+        {
+          "title": "Octopus",
+          "url": "https://simple.wikipedia.org/wiki/Octopus",
+          "similarity": 0.4265,
+          "type": "wiki"
+        }
+      ],
+      "corpus_coverage": "wiki_only",
+      "wiki_chunks": 5,
+      "custom_chunks": 0,
+      "answer_preview": "I do not know based on the provided context. \nSources:\n[1] Learning | https://simple.wikipedia.org/wiki/Learning\n[2] Artificial intelligence | https://simple.wikipedia.org/wiki/Artificial%20intelligence\n[3] Artificial intelligence | https://simple.wikipedia.org/wiki/Artificial%20intelligence\n[4] Error | https://simple.wikipedia.org/wiki/Error\n[5] Octopus | https://simple.wikipedia.org/wiki/Octopus.",
+      "full_answer": "I do not know based on the provided context.\n\nSources:\n[1] Learning | https://simple.wikipedia.org/wiki/Learning\n[2] Artificial intelligence | https://simple.wikipedia.org/wiki/Artificial%20intelligence\n[3] Artificial intelligence | https://simple.wikipedia.org/wiki/Artificial%20intelligence\n[4] Error | https://simple.wikipedia.org/wiki/Error\n[5] Octopus | https://simple.wikipedia.org/wiki/Octopus",
+      "grounded": false
+    },
+    {
+      "query_id": "C05",
+      "query_type": "CROSS-CORPUS",
+      "query": "How does volcanic activity at tectonic plate boundaries affect climate and human civilizations?",
+      "top_title": "05 Plate Tectonics Volcanoes",
+      "top_url": "local://data/05_plate_tectonics_volcanoes.txt",
+      "top_similarity": 0.6438,
+      "all_sources": [
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6438,
+          "type": "custom"
+        },
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6337,
+          "type": "custom"
+        },
+        {
+          "title": "Volcano",
+          "url": "https://simple.wikipedia.org/wiki/Volcano",
+          "similarity": 0.6278,
+          "type": "wiki"
+        },
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6258,
+          "type": "custom"
+        },
+        {
+          "title": "05 Plate Tectonics Volcanoes",
+          "url": "local://data/05_plate_tectonics_volcanoes.txt",
+          "similarity": 0.6178,
+          "type": "custom"
+        }
+      ],
+      "corpus_coverage": "both",
+      "wiki_chunks": 1,
+      "custom_chunks": 4,
+      "answer_preview": "Volcanic activity at tectonic plate boundaries can have significant effects on climate and human civilizations. A volcanic eruption can have catastrophic global consequences for agriculture, aviation, and climate (2: 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt).",
+      "full_answer": "Volcanic activity at tectonic plate boundaries can have significant effects on climate and human civilizations. A volcanic eruption can have catastrophic global consequences for agriculture, aviation, and climate (2: 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt). The study of plate tectonics and volcanism is also important for understanding the deep carbon cycle that regulates Earth's long-term climate over millions of years (2: 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt). \n\nSources:\n1. 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt\n2. 05 Plate Tectonics Volcanoes, local://data/05_plate_tectonics_volcanoes.txt",
+      "grounded": true
+    }
+  ]
+}
